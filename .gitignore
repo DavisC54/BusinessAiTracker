@@ -24,3 +24,11 @@ env/
 *.swp
 *.swo
 *~
+
+# OpenClaw
+.openclaw-source/
+openclaw-workspace/
+openclaw-config/credentials/
+openclaw-config/memory/
+openclaw-config/*.db
+openclaw-config/*.db-journal

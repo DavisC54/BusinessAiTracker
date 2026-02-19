@@ -1,0 +1,22 @@
+{
+  "$schema": "https://docs.openclaw.ai/schema/settings.json",
+  "gateway": {
+    "bind": "loopback",
+    "mode": "local",
+    "controlUi": {
+      "enabled": false,
+      "dangerouslyDisableDeviceAuth": false
+    },
+    "mdns": {
+      "enabled": false
+    }
+  },
+  "ai": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-4-20250514"
+  },
+  "logging": {
+    "enabled": true,
+    "level": "info"
+  }
+}
