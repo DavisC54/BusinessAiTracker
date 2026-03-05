@@ -24,3 +24,18 @@ env/
 *.swp
 *.swo
 *~
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads
+uploads/
+
+# Logs
+*.log
