@@ -24,3 +24,7 @@ env/
 *.swp
 *.swo
 *~
+
+# Raid bot
+screenshots/
+raid_bot.log
